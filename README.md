@@ -1,1 +1,1 @@
-Esto sera un fichero para mostrar los commits a revertir. Ya lo he acabado todo.
+Esto sera un fichero para mostrar los commits a revertir. El cliente ya puede seguir utilizando nuestro proyecto de mates.
